@@ -1,0 +1,485 @@
+/* Configurações gerais */
+rar * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(to bottom, #003366, #85bbd6);
+  color: white;
+  display: flex;
+  /* Flexbox no body para centralização */
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  /* Garante a altura total da viewport */
+}
+
+/* Estilo dos formulários */
+.container-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  /* Ajusta a altura para o contêiner do formulário */
+}
+
+.forms {
+  background-color: #005594;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 450px;
+  height: 100%;
+  text-align: center;
+}
+
+
+.titulo-form {
+  color: white;
+  font-family: 'Helvetica';
+  /* Corrija a fonte se necessário */
+  font-size: 20px;
+  margin: 40px 0px 20px 10px;
+}
+
+.text-form {
+  font-size: 18px;
+  color: #fff;
+  font-family: 'Inter', medium;
+}
+
+.design-input {
+  width: 380px;
+  padding: 12px;
+  margin: 4px 0px 24px 0px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.forms form div, #form-user-login div{
+  width: 400px;
+  margin: 0 auto;
+}
+
+.forms form button, #form-user-login button{
+  width: 270px;
+  margin: 0 auto;
+}
+
+.design-input[type="text"],
+.design-input[type="password"] {
+  font-size: 16px;
+  font-family: 'Arial', sans-serif;
+  /* Corrija a fonte se necessário */
+}
+
+/* Olho */
+.label-password {
+  position: relative;
+  margin-top: 2%;
+  margin-bottom: 5%;
+  border-radius: 10px;
+}
+
+.bi-eye-fill {
+  position: absolute;
+  top: 44%;
+  right: 4%;
+  cursor: pointer;
+  color: #005594;
+}
+
+.bi-eye-slash-fill {
+  position: absolute;
+  top: 44%;
+  right: 4%;
+  cursor: pointer;
+  color: #005594;
+}
+
+button.design-input {
+  background-color: #F78B1F;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button.design-input:hover {
+  background-color: rgb(216, 68, 14);
+}
+
+
+#btn-alugar,
+#btn-renovar {
+  background-color: #F78B1F;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+
+
+/* Link de cadastro */
+.link-cadastro {
+  color: #F78B1F;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+.link-cadastro:hover {
+  text-decoration: underline;
+}
+
+/* Estilo do modal */
+.modal-login {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  /* Acima de outros elementos */
+  left: 0;
+  top: 0;
+  width: 100%;
+  /* O modal cobre a tela inteira */
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  /* Fundo escurecido */
+}
+
+.modal-content-login {
+  background-color: #fff;
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+  max-width: 400px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.modal-content-login p {
+  color: #333;
+}
+
+.close-btn-login {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  top: 10px;
+  cursor: pointer;
+}
+
+.close-btn-login:hover,
+.close-btn-login:focus {
+  color: red;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+/* Estilos básicos para o modal */
+#modal-alert {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Estilos para o conteúdo do modal */
+.modal-content {
+  background-color: #fefefe;
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+  max-width: 400px;
+  border-radius: 8px;
+  position: relative;
+
+}
+
+/* Estilo para o botão de fechar (X) */
+.close-btn {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+  color: red;
+  text-decoration: none;
+  /* Remove sublinhado */
+}
+
+/* Estilo para a mensagem dentro do modal */
+.modal-content p {
+  margin: 0;
+  padding: 10px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+
+/*Formulario da PG  Cadastro de Livros */
+
+.form-addLivro {
+  background-color: blue;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  /* Sombra sutil ao redor do formulário */
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+}
+
+
+
+/*Relatorio de emprestimos */
+
+#relatorio {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  text-align: center;
+  /* color: #333; */
+}
+
+.search-container {
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.search-container form {
+  display: inline-block;
+}
+
+input,
+select {
+  padding: 10px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.botaoBusca {
+  padding: 10px;
+  background-color: #F78B1F;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.botaoBusca:hover {
+  background-color: rgb(216, 68, 14);
+  ;
+}
+
+.table-container {
+  width: 90%;
+  margin: 0 auto;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #005594;
+  color: white;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+.no-data {
+  text-align: center;
+  color: #888;
+  padding: 20px;
+}
+
+/* Estilização do botão de adicionar livros */
+.add-book-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.add-book-container button {
+  padding: 12px 20px;
+  background-color: #F78B1F;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 10px 5px 10px 0px;
+}
+
+.add-book-container button:hover {
+  background-color: rgb(216, 68, 14);
+  ;
+}
+
+.design-inputRelatorio {
+  background-color: #F78B1F;
+  color: white;
+  border: none;
+  cursor: pointer;
+  width: 80px;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* CONFIGURAÇÃO DOS MODAL cadastro de livros */
+.modal-success {
+  color: green;
+}
+
+.modal-error {
+  color: red;
+}
+
+.modal-title-success {
+  color: green;
+}
+
+.modal-title-error {
+  color: red;
+}
+
+@media screen and (max-width: 480px) {
+  /*Deixando "index" e "register-user" responsivo */
+  main{
+    width: 90%;
+  }
+
+  .col-md-6, .container-form{
+    margin: 20px;
+  }
+
+  .titulo-form{
+    text-align: center;
+  }
+
+  .forms{
+    width: 360px;
+    text-align:inherit;
+  }
+
+  #form-user-login{
+    margin-left: 8%;
+  }
+
+  #form-user-login button{
+    margin-left: 4%;
+  }
+
+  .links-card-login{
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .links-card-cadastro{
+    margin-left: 2%;
+  }
+
+  .card-cadastro{
+    margin-left: 10%;
+  }
+
+  #cad-btn{
+    width: 280px;
+  }
+  
+  .design-input{
+    width: 70%;
+    /* width: 300px;
+    height: 50px; */
+  }
+
+  .link-cadastro{
+    margin-top: 0px;
+  }
+
+  .bi-eye-fill, .bi-eye-slash-fill{
+    top: 42%;
+    right: 32%;
+  }
+
+  .modal-login{
+    text-align: center;
+  }
+
+  .table-bordered thead tr th, .table-container thead tr th{
+    display: flex;
+    justify-content: center;
+    width: 200px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .btn-danger{
+    margin-top: 20px;
+    margin-right: 270px;
+  }
+
+  /* Deixando o "Dashboard-adm" responsivo */
+  #search-container{
+    margin-top: 30px;
+  }
+
+  .labelMes select{
+    width: 140px;
+  }
+
+  .labelAno input{
+    width: 180px;
+  }
+  
+  .add-book-container{
+    width: 400px;
+  }
+}
